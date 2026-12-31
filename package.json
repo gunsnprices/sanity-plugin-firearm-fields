@@ -13,7 +13,8 @@
     "gunsnprices",
     "sanity",
     "sanity-plugin",
-    "sanity-studio"
+    "sanity-studio",
+    "sanity-studio-plugin"
   ],
   "homepage": "https://gunsnprices.com",
   "bugs": {
@@ -62,29 +63,29 @@
     "gunsnprices": "^0.1.2"
   },
   "devDependencies": {
-    "@sanity/pkg-utils": "^13.0.16",
-    "@sanity/plugin-kit": "^10.1.0",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.8",
     "@types/react": "^19.3.0",
     "jsdom": "^29.1.1",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.92.0",
-    "oxlint-tsgolint": "^7.0.2006",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.22.0",
-    "styled-components": "^6.6.0",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.0"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "sanity": "^5 || ^6"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   }
 }

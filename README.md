@@ -23,7 +23,7 @@ API key, no account.
 npm install sanity-plugin-firearm-fields
 ```
 
-Works with Sanity Studio v5 and v6.
+Works with Sanity Studio v6 and v7.
 
 ## Usage
 

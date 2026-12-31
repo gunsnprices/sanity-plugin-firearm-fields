@@ -35,10 +35,7 @@ export interface CaliberSuggestion {
 }
 
 function fold(s: string): string {
-  return s
-    .toLowerCase()
-    .replace(/[×х]/g, 'x')
-    .replace(/[″”]/g, '"')
+  return s.toLowerCase().replace(/[×х]/g, 'x').replace(/[″”]/g, '"')
 }
 
 function words(s: string): string[] {
